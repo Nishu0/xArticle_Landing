@@ -1,65 +1,240 @@
 import Image from "next/image";
 
-export default function Home() {
+export default function LandingPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className="min-h-screen bg-black text-[#e7e9ea]">
+      {/* Navigation */}
+      <nav className="flex items-center justify-between px-8 py-6 max-w-4xl mx-auto">
+        <Image 
+          src="/logo.png" 
+          alt="XArticles" 
+          width={32} 
+          height={32}
+          className="rounded"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+        <div className="flex items-center gap-6 text-sm text-[#71767b]">
+          <a href="#features" className="hover:text-white">features</a>
+          <a href="#privacy" className="hover:text-white">privacy</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">x</a>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <main className="px-8 py-16 max-w-4xl mx-auto">
+        <h1 className="text-4xl font-bold mb-4">x articles</h1>
+        <p className="text-[#71767b] text-lg mb-8">
+          never lose track of your reading on x. everything stored locally.
+        </p>
+        
+        <div className="flex gap-4 mb-16">
+          <a 
+            href="#" 
+            className="bg-white text-black px-6 py-3 rounded font-medium hover:bg-[#e7e9ea] transition-colors"
+          >
+            add to chrome
+          </a>
+          <a 
+            href="#features" 
+            className="border border-[#2f3336] px-6 py-3 rounded font-medium hover:border-[#71767b] transition-colors"
+          >
+            see features
+          </a>
+        </div>
+
+        {/* Infinite Scrolling Preview */}
+        <style>{`
+          @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+          }
+          .marquee-track {
+            animation: marquee 25s linear infinite;
+          }
+        `}</style>
+        <div className="mb-24 overflow-hidden">
+          <div className="flex gap-8 marquee-track" style={{ width: 'max-content' }}>
+            {/* First set of images */}
+            <Image
+              src="/live tracking.png"
+              alt="Live Tracking"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            <Image
+              src="/discover.png"
+              alt="Discover"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            <Image
+              src="/inspiration.png"
+              alt="Inspiration"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            <Image
+              src="/setting.png"
+              alt="Settings"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            {/* Duplicate set for seamless loop */}
+            <Image
+              src="/live tracking.png"
+              alt="Live Tracking"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            <Image
+              src="/discover.png"
+              alt="Discover"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            <Image
+              src="/inspiration.png"
+              alt="Inspiration"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+            <Image
+              src="/setting.png"
+              alt="Settings"
+              width={320}
+              height={400}
+              className="rounded-lg border border-[#2f3336] flex-shrink-0"
+            />
+          </div>
+        </div>
+
+        {/* Features Section */}
+        <section id="features" className="mb-24">
+          <h2 className="text-2xl font-bold mb-6">what you get</h2>
+          
+          <div className="space-y-8 text-[#d9d9d9]">
+            <div>
+              <h3 className="font-bold text-white mb-2">track your reading</h3>
+              <p className="text-[#71767b]">
+                see live progress on every x article you read. know exactly where you left off. 
+                switch between pending and finished articles.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-bold text-white mb-2">discover new content</h3>
+              <p className="text-[#71767b]">
+                find the latest articles from across x. never miss trending discussions 
+                from writers you haven't discovered yet.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-bold text-white mb-2">follow your inspirations</h3>
+              <p className="text-[#71767b]">
+                add up to 3 favorite authors. get notified when they publish something new. 
+                check for new articles with one click.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-bold text-white mb-2">your data, your control</h3>
+              <p className="text-[#71767b]">
+                everything is stored locally in your chrome browser. no servers. no accounts. 
+                no tracking. complete privacy.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Divider */}
+        <hr className="border-[#2f3336] mb-24" />
+
+        {/* Privacy Section */}
+        <section id="privacy" className="mb-24">
+          <h2 className="text-xl font-bold mb-6">we don't store anything</h2>
+          
+          <div className="space-y-4 text-[#71767b]">
+            <p>
+              here's the thing. most extensions send your data to servers. track what you read. 
+              build profiles. sell insights.
+            </p>
+            
+            <p>
+              we don't do any of that.
+            </p>
+            
+            <p>
+              x articles runs entirely in your browser. your reading history, your progress, 
+              your favorite authors—all of it stays on your device. we literally cannot see 
+              what you're reading even if we wanted to.
+            </p>
+            
+            <p className="text-white font-medium">
+              your reading habits are yours alone.
+            </p>
+          </div>
+        </section>
+
+        {/* Divider */}
+        <hr className="border-[#2f3336] mb-24" />
+
+        {/* CTA */}
+        <section className="mb-24">
+          <p className="text-[#71767b] mb-6">
+            stop losing articles in your bookmarks. start reading smarter.
+          </p>
+          
+          <a 
+            href="#" 
+            className="inline-block bg-white text-black px-6 py-3 rounded font-medium hover:bg-[#e7e9ea] transition-colors"
+          >
+            add to chrome
+          </a>
+        </section>
+      </main>
+
+      {/* Footer */}
+      <footer className="px-8 py-12 border-t border-[#2f3336]">
+        <div className="max-w-4xl mx-auto flex items-center justify-between">
+          <div className="flex items-center gap-2 text-[#71767b] text-sm">
+            <Image 
+              src="/logo.png" 
+              alt="XArticles" 
+              width={20} 
+              height={20}
+              className="rounded"
+            />
+            <span>x articles</span>
+          </div>
+          <p className="text-[#71767b] text-sm">
+            inspired by{" "}
+            <a 
+              href="https://x.com/0xratnakar" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-white hover:underline"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              0xratnakar
+            </a>
+            {" "}· built by{" "}
+            <a 
+              href="https://x.com/itsnishu" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-white hover:underline"
             >
-              Learning
-            </a>{" "}
-            center.
+              itsnishu
+            </a>
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </footer>
     </div>
   );
 }
