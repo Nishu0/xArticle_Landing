@@ -15,7 +15,7 @@ export default function LandingPage() {
         <div className="flex items-center gap-6 text-sm text-[#71767b]">
           <a href="#features" className="hover:text-white">features</a>
           <a href="#privacy" className="hover:text-white">privacy</a>
-          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">x</a>
+          <a href="https://x.com/itsnishu" target="_blank" rel="noopener noreferrer" className="hover:text-white">x</a>
         </div>
       </nav>
 
