@@ -27,16 +27,14 @@ export default function LandingPage() {
         </p>
         
         <div className="flex gap-4 mb-16">
-          <button 
-            disabled
-            className="bg-[#71767b] text-black px-6 py-3 rounded font-medium cursor-not-allowed opacity-70 relative group"
-            title="coming soon follow itsnishu for notification"
+          <a 
+            href="https://chromewebstore.google.com/detail/xarticles/moanmopdiiodpfpedflbcggbioolfcdp"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-white text-black px-6 py-3 rounded font-medium hover:bg-gray-200 transition-colors"
           >
             add to chrome
-            <span className="absolute -bottom-10 left-1/2 -translate-x-1/2 bg-[#1d1d1d] text-[#71767b] text-xs px-3 py-2 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
-              coming soon follow itsnishu for notification
-            </span>
-          </button>
+          </a>
           <a 
             href="#features" 
             className="border border-[#2f3336] px-6 py-3 rounded font-medium hover:border-[#71767b] transition-colors"
@@ -195,16 +193,14 @@ export default function LandingPage() {
             stop losing articles in your bookmarks. start reading smarter.
           </p>
           
-          <button 
-            disabled
-            className="bg-[#71767b] text-black px-6 py-3 rounded font-medium cursor-not-allowed opacity-70 relative group"
-            title="coming soon follow itsnishu for notification"
+          <a 
+            href="https://chromewebstore.google.com/detail/xarticles/moanmopdiiodpfpedflbcggbioolfcdp"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-white text-black px-6 py-3 rounded font-medium hover:bg-gray-200 transition-colors"
           >
             add to chrome
-            <span className="absolute -bottom-10 left-1/2 -translate-x-1/2 bg-[#1d1d1d] text-[#71767b] text-xs px-3 py-2 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
-              coming soon follow itsnishu for notification
-            </span>
-          </button>
+          </a>
         </section>
       </main>
 
